@@ -2230,7 +2230,7 @@ function CGame(a) {
     D.hide();
     $(s_oMain).trigger("recharge");
   };
-  var __API_URL = "http://telyzagame.com/api/v1/roulette";
+  var __API_URL = "https://telyzagame.com/api/v1/roulette";
   var __serverNumber = null;
   var __serverGain = null;
 
